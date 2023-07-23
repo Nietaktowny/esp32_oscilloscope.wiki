@@ -153,10 +153,3 @@ Native:
     int main(void) {
       runUnityTests();
     }
-
-## List of TODOs
-
- - [x] Preparing use structure of Unity for unit tests
- - [x] Preparing use of CMock for main app and libraries
- - [x] Preparing basic README for test directory
- - [ ] Automate generating CMock files also on remote machines when using workflows.
